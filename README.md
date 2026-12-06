@@ -2,8 +2,6 @@
 
 A deep learning-based time series forecasting application that predicts future retail sales using a **Conv1D + GRU hybrid neural network**. The project analyzes historical sales patterns across multiple stores and products to generate demand forecasts through an interactive Streamlit application.
 
-\<p align="center">   \<a href="[https://timeseriesforecastingdeeplearning-wkk6ezxq2l8nj54ufxapvy.streamlit.app/](https://timeseriesforecastingdeeplearning-wkk6ezxq2l8nj54ufxapvy.streamlit.app/)">     \<img src="[https://img.shields.io/badge/Live%20Demo-Streamlit-red?style=for-the-badge&logo=streamlit](https://img.shields.io/badge/Live%20Demo-Streamlit-red?style=for-the-badge\&logo=streamlit)" alt="Live Demo">   \</a>   \<a href="[https://github.com/surya999610/time_series_forecasting_deep_learning](https://github.com/surya999610/time_series_forecasting_deep_learning)">     \<img src="[https://img.shields.io/badge/GitHub-Repository-black?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Repository-black?style=for-the-badge\&logo=github)" alt="GitHub">   \</a> \</p>
-
 ---
 
 ## 🚀 Live Application
